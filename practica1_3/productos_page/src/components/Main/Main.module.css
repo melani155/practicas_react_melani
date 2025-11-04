@@ -1,0 +1,12 @@
+.main {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 40px;
+  padding: 60px;
+  width: 100%;
+  min-height: 80vh; /* ocupa casi toda la pantalla */
+  box-sizing: border-box;
+}
